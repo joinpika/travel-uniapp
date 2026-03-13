@@ -1,6 +1,5 @@
 import App from './App'
-import uviewPlus  from 'uview-plus'
-import './api/mock.js'
+import uviewPlus from 'uview-plus'
 // #ifndef VUE3
 import Vue from 'vue'
 import './uni.promisify.adaptor'
